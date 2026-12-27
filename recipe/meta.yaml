@@ -3,7 +3,7 @@
 
 package:
   name: r-brms
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a3001754a1d03c1415d4822c5dd72c89c461b59e1466ded3c29c86211efd4d89
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
